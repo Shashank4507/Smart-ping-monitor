@@ -67,7 +67,6 @@ Smart-ping-monitor/
 ├── src/
 │   └── NetworkPingMonitor.java    # Main application file
 ├── README.md                      # This file
-└── simple-ping-monitor-prd.md    # Project requirements document
 ```
 
 ## Technical Implementation
